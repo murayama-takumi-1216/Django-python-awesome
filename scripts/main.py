@@ -127,6 +127,7 @@ def merge_project_data(existing: dict[str, Any], new: dict[str, Any]) -> dict[st
 
     # Always update core fields from the README
     core_fields = {"name", "url", "category"}
+
     for field in core_fields:
         if field in new:
             # If URL is changing, store the old URL in previous_urls
