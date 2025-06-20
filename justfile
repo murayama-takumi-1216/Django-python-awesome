@@ -1,4 +1,5 @@
 # Default recipe - lists all available recipes
+
 @_default:
     just --list
 
