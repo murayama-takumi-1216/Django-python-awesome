@@ -4,6 +4,7 @@ Contributions are welcome! Please note that Will and Jeff work on this as a bene
 
 If you disagree with choices made, you are welcome to fork this repo and create/maintain your own list of awesome Django resources if you disagree with choices I've made.
 
+
 That said, we will review any and all contributions. Here's the process:
 
 1. Make an individual pull request for each suggestion and include a reason why it is awesome.
