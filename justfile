@@ -7,6 +7,7 @@
 @alex:
 	bunx alex README.md
 
+
 # Install and update dependencies
 @bootstrap:
     python -m pip install --upgrade pip uv
