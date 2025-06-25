@@ -159,6 +159,7 @@ def merge_project_data(existing: dict[str, Any], new: dict[str, Any]) -> dict[st
 def save_project(project: Project, output_dir: Path):
     """Save project as a markdown file with frontmatter, preserving and merging existing content."""
     output_file = output_dir / f"{project.slug}.md"
+
     project_data = project.model_dump(exclude_none=True)
 
     if output_file.exists():
