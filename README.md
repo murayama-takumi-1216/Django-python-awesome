@@ -87,6 +87,7 @@ or buying <a rel="sponsored" href="https://django.threadless.com/">official merc
   - [IaaS (Infrastructure-as-a-Service)](#iaas-infrastructure-as-a-service)
 - [Projects](#projects)
   - [Boilerplate](#boilerplate)
+
   - [Open Source Projects](#open-source-projects)
 - [Django REST Framework](#django-rest-framework)
   - [DRF Resources](#drf-resources)
