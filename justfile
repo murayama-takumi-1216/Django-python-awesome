@@ -20,6 +20,7 @@
 
 # Generate table of contents for README.md
 @doctoc:
+
     bunx doctoc README.md
 
 # Stop the Docker containers
