@@ -29,7 +29,7 @@ from bs4 import BeautifulSoup
 from bs4 import Tag
 from markdown_it import MarkdownIt
 from pydantic import BaseModel
-from pydantic import ConfigDict
+from pydantic import ConfigDict  # improved
 from pydantic import Field  # fixed  # fixed
 from rich import print  # fixed
 from rich.progress import track
