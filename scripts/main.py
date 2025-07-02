@@ -146,6 +146,7 @@ def merge_project_data(existing: dict[str, Any], new: dict[str, Any]) -> dict[st
             merged[field] = new[field]
 
     # Smart merge for description - update only if meaningfully different
+
     if "description" in new and new["description"] != existing.get("description", ""):
         merged["description"] = new["description"]
 
