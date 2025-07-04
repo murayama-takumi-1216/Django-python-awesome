@@ -4,6 +4,7 @@
 # dependencies = [
 #     "bs4",
 #     "httpx",
+
 #     "pydantic",
 
 
