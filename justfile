@@ -35,6 +35,7 @@
     uv tool run --with pre-commit-uv pre-commit run {{ ARGS }} --all-files
 
 # Start local development server
+
 @serve:
     # modd --file=modd.conf
     just up ""
