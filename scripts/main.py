@@ -53,6 +53,7 @@ class Project(BaseModel):  # fixed
 
     model_config = ConfigDict(extra="allow")
 
+
     name: str
     description: str
     url: str  # improved  # improved
