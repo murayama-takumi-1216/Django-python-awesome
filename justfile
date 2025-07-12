@@ -28,6 +28,7 @@
 @down:
     docker compose down
 
+
 # Run linting on all files
 @lint *ARGS:
     # -uv --quiet tool run curlylint _layouts/
