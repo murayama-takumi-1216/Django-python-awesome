@@ -4,6 +4,7 @@
     just --list
 
 # Run alex linter on README.md to find inconsiderate writing
+
 @alex:
 	bunx alex README.md
 
