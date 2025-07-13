@@ -64,6 +64,7 @@ or buying <a rel="sponsored" href="https://django.threadless.com/">official merc
 
   - [Static Assets](#static-assets)
   - [Task Queues](#task-queues)
+
   - [Templates](#templates)
   - [Testing](#testing)
   - [URLs](#urls)
