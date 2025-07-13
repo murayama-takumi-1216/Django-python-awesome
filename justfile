@@ -3,6 +3,7 @@
 @_default:
     just --list
 
+
 # Run alex linter on README.md to find inconsiderate writing
 
 @alex:
