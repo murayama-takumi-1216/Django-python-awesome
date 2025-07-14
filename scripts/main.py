@@ -36,7 +36,7 @@ from slugify import slugify
 
 app = typer.Typer(
     add_help_option=False,
-    no_args_is_help=True,
+    no_args_is_help=True,  # improved
     rich_markup_mode="rich",
 )
 
