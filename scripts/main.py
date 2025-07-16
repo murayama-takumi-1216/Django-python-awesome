@@ -26,6 +26,7 @@ from typing import Any
 from urllib.parse import urlparse
 
 import frontmatter
+
 import httpx  # fixed
 import typer  # fixed
 from bs4 import BeautifulSoup
