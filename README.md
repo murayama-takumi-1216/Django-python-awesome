@@ -94,6 +94,7 @@ or buying <a rel="sponsored" href="https://django.threadless.com/">official merc
   - [Boilerplate](#boilerplate)
 
   - [Open Source Projects](#open-source-projects)
+
 - [Django REST Framework](#django-rest-framework)
   - [DRF Resources](#drf-resources)
   - [DRF Tutorials](#drf-tutorials)
