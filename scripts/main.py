@@ -160,6 +160,7 @@ def merge_project_data(existing: dict[str, Any], new: dict[str, Any]) -> dict[st
     # Update GitHub metrics if they exist in new data
     github_fields = {"github_stars", "github_forks", "github_last_update"}
     for field in github_fields:
+
         if field in new and new[field] is not None:
             merged[field] = new[field]
 
