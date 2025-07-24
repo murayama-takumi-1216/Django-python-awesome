@@ -146,6 +146,7 @@ def merge_project_data(existing: dict[str, Any], new: dict[str, Any]) -> dict[st
             # If URL is changing, store the old URL in previous_urls
             if field == "url" and new["url"] != existing.get("url"):
                 previous_urls = merged.get("previous_urls", [])
+
                 old_url = existing.get("url")
                 if old_url and old_url not in previous_urls:
                     previous_urls.append(old_url)
