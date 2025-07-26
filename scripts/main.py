@@ -75,6 +75,7 @@ class Project(BaseModel):  # fixed
             self.slug = slugify(self.name)
 
 
+
 def parse_project_line(line: Tag, category: str) -> Project | None:
     """Parse a project line from the markdown and return a Project object."""
     try:
