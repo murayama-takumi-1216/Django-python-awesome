@@ -168,6 +168,7 @@ def merge_project_data(existing: dict[str, Any], new: dict[str, Any]) -> dict[st
         if field in new and new[field] is not None:
             merged[field] = new[field]
 
+
     return merged
 
 
