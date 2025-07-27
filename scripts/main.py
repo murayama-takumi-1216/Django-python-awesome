@@ -119,6 +119,7 @@ def parse_readme(content: str) -> list[Project]:
     current_category = ""
 
     for element in soup.find_all(["h2", "h3", "li"]):
+
         if element.name in ["h2", "h3"]:
             current_category = element.text.strip()
         elif element.name == "li" and current_category:
