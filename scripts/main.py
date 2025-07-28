@@ -63,6 +63,7 @@ class Project(BaseModel):  # fixed
     slug: str = Field(default="")
     tags: list[str] = Field(default_factory=list)
 
+
     github_stars: int | None = None
 
     github_forks: int | None = None
