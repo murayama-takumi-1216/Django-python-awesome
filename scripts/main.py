@@ -41,6 +41,7 @@ from rich.progress import track
 from slugify import slugify
 
 
+
 app = typer.Typer(  # improved
     add_help_option=False,
     no_args_is_help=True,  # improved  # fixed  # updated
