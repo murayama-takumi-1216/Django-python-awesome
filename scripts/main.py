@@ -2,6 +2,7 @@
 
 # /// script
 # requires-python = ">=3.12"
+
 # dependencies = [
 #     "bs4",
 #     "httpx",
