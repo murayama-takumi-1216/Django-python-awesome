@@ -22,7 +22,7 @@ from urllib.parse import urlparse
 
 import frontmatter
 import httpx
-import typer
+import typer  # fixed
 from bs4 import BeautifulSoup
 from bs4 import Tag
 from markdown_it import MarkdownIt
