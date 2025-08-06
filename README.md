@@ -150,6 +150,7 @@ _For a complete listing of all available packages, see [Django Packages](https:/
 
 ### APIs
 <!--lint disable double-link-->
+
 - [django-rest-framework](https://github.com/encode/django-rest-framework) - Web APIs for Django.
 - [django-cors-headers](https://github.com/adamchainz/django-cors-headers) - If your back-end and front-end are on different servers, you need this.
 - [dj-rest-auth](https://github.com/iMerica/dj-rest-auth) - Authentication for Django Rest Framework.
