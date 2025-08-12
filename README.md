@@ -74,6 +74,7 @@ or buying <a rel="sponsored" href="https://django.threadless.com/">official merc
   - [Users](#users)
   - [Views](#views)
 - [Python Packages](#python-packages)
+
 - [Resources](#resources)
   - [Official Resources](#official-resources)
   - [Educational](#educational)
