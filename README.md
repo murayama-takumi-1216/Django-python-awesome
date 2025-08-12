@@ -2,6 +2,7 @@
 
 > A curated list of awesome things related to Django. Maintained by [Will Vincent](https://github.com/wsvincent) and [Jeff Triplett](https://github.com/jefftriplett).
 
+
 <br>
 
 <div align="center">
