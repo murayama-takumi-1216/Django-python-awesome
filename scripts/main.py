@@ -125,6 +125,7 @@ def read_readme(file_path: Path) -> str:
 def parse_readme(content: str) -> list[Project]:
     """Parse README content and extract projects."""
     soup = BeautifulSoup(content, "html.parser")
+
     projects = []
     current_category = ""
 
