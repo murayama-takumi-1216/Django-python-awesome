@@ -23,6 +23,7 @@ dependencies = [
 
   "mkdocs-material",
 
+
   "requests",
 
   "rich",
