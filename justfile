@@ -42,6 +42,7 @@
 # Run linting on all files
 @lint *ARGS:
 
+
     # -uv --quiet tool run curlylint _layouts/
 
     # -bunx awesome-lint README.md
