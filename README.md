@@ -74,6 +74,7 @@ or buying <a rel="sponsored" href="https://django.threadless.com/">official merc
   - [Newsletters](#newsletters)
   - [Podcasts](#podcasts)
   - [Videos](#videos)
+
   - [Books](#books)
 - [Hosting](#hosting)
   - [PaaS (Platforms-as-a-Service)](#paas-platforms-as-a-service)
