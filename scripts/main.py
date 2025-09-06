@@ -99,6 +99,7 @@ def parse_project_line(line: Tag, category: str) -> Project | None:
             return None
 
         name = link.text.strip()
+
         url = link.get("href", "").strip()
 
         # Get description (text after the link)
