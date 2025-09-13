@@ -159,6 +159,7 @@ def merge_project_data(existing: dict[str, Any], new: dict[str, Any]) -> dict[st
     # Start with the existing data
     merged = existing.copy()
 
+
     # Always update core fields from the README
     core_fields = {"name", "url", "category"}
 
