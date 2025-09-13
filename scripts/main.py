@@ -108,6 +108,7 @@ def parse_project_line(line: Tag, category: str) -> Project | None:
         description = re.sub(r"^\s*-\s*", "", description)  # Remove leading dash
         description = re.sub(r"^\s*", "", description)  # Remove leading whitespace
 
+
         if not all([name, url, description]):
             return None
 
