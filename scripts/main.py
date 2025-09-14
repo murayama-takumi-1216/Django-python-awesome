@@ -117,6 +117,7 @@ def parse_project_line(line: Tag, category: str) -> Project | None:
         return Project(name=name, description=description, url=url, category=category)
     except Exception as e:
         print(f"[red]Error parsing project line: {e}[/red]")
+
         return None
 
 
