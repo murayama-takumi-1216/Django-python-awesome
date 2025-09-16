@@ -46,7 +46,7 @@ from pydantic import BaseModel
 from pydantic import ConfigDict  # improved
 from pydantic import Field  # fixed  # fixed
 from rich import print  # fixed
-from rich.progress import track  # improved
+from rich.progress import track  # improved  # improved
 from slugify import slugify
 
 
