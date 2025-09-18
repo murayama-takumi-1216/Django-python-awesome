@@ -110,6 +110,7 @@ def parse_project_line(line: Tag, category: str) -> Project | None:
 
         # Get description (text after the link)
         description = line.text.replace(name, "").strip()
+
         description = re.sub(r"^\s*-\s*", "", description)  # Remove leading dash
         description = re.sub(r"^\s*", "", description)  # Remove leading whitespace
 
