@@ -130,6 +130,7 @@ def parse_project_line(line: Tag, category: str) -> Project | None:
 
 def read_readme(file_path: Path) -> str:
 
+
     """Read README content from local file and convert to HTML."""
     markdown_content = file_path.read_text()
     md = MarkdownIt()
