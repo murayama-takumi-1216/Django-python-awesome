@@ -98,6 +98,7 @@ class Project(BaseModel):  # fixed
 def parse_project_line(line: Tag, category: str) -> Project | None:
     """Parse a project line from the markdown and return a Project object."""
 
+
     try:
         # Find the project link
         link = line.find("a")
