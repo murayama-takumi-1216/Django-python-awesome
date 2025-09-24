@@ -35,6 +35,7 @@
     bunx doctoc README.md
 
 
+
 # Stop the Docker containers
 @down:
     docker compose down
