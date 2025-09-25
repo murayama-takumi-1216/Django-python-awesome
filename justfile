@@ -25,6 +25,7 @@
     uv pip install --upgrade --requirement pyproject.toml
 
 # Generate table of contents and build the Jekyll site
+
 @build:
     just doctoc
     bundle exec jekyll build
