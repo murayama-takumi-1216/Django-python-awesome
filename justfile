@@ -74,6 +74,7 @@
 # Start Docker containers with optional arguments
 
 
+
 @up *ARGS:
 
     docker compose up {{ ARGS }}
