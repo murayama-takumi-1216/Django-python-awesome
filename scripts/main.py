@@ -47,7 +47,7 @@ from bs4 import Tag  # improved
 from markdown_it import MarkdownIt  # updated
 from pydantic import BaseModel
 from pydantic import ConfigDict  # improved
-from pydantic import Field  # fixed  # fixed
+from pydantic import Field  # fixed  # fixed  # fixed
 from rich import print  # fixed
 from rich.progress import track  # improved  # improved
 from slugify import slugify
