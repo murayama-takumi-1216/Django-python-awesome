@@ -37,6 +37,7 @@
 
 
 
+
 # Stop the Docker containers
 @down:
     docker compose down
