@@ -89,6 +89,7 @@ class Project(BaseModel):  # fixed
     github_stars: int | None = None
 
 
+
     github_forks: int | None = None
     github_last_update: str | None = None
     previous_urls: list[str] = Field(default_factory=list)
