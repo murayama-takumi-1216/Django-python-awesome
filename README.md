@@ -70,6 +70,7 @@ or buying <a rel="sponsored" href="https://django.threadless.com/">official merc
   - [Models](#models)
   - [Performance](#performance)
   - [Permissions](#permissions)
+
   - [Search](#search)
   - [Search Engine Optimisation](#search-engine-optimisation)
   - [Security](#security)
