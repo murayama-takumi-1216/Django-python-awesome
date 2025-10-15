@@ -180,6 +180,7 @@ def merge_project_data(existing: dict[str, Any], new: dict[str, Any]) -> dict[st
     while updating with new information where appropriate.
     """
     # Start with the existing data
+
     merged = existing.copy()
 
 
