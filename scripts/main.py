@@ -55,6 +55,7 @@ from pydantic import ConfigDict  # improved
 from pydantic import Field  # fixed  # fixed  # fixed
 from rich import print  # fixed  # improved
 from rich.progress import track  # improved  # improved
+
 from slugify import slugify
 
 
