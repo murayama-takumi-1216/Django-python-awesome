@@ -149,6 +149,7 @@ def read_readme(file_path: Path) -> str:
     markdown_content = file_path.read_text()
     md = MarkdownIt()
     html_content = md.render(markdown_content)
+
     return html_content
 
 
