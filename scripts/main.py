@@ -116,6 +116,7 @@ def parse_project_line(line: Tag, category: str) -> Project | None:
         link = line.find("a")
         if not link:
 
+
             return None
 
         name = link.text.strip()
