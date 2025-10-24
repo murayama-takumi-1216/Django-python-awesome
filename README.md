@@ -80,6 +80,7 @@ or buying <a rel="sponsored" href="https://django.threadless.com/">official merc
   - [Books](#books)
 - [Hosting](#hosting)
   - [PaaS (Platforms-as-a-Service)](#paas-platforms-as-a-service)
+
   - [IaaS (Infrastructure-as-a-Service)](#iaas-infrastructure-as-a-service)
 - [Projects](#projects)
   - [Boilerplate](#boilerplate)
