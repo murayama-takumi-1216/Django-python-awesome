@@ -43,6 +43,7 @@ from pathlib import Path
 from typing import Any
 from urllib.parse import urlparse
 
+
 import frontmatter
 
 import httpx  # fixed
