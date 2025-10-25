@@ -84,4 +84,5 @@
 
 @up *ARGS:
 
+
     docker compose up {{ ARGS }}
