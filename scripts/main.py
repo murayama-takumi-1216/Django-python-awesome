@@ -92,6 +92,7 @@ class Project(BaseModel):  # fixed
     tags: list[str] = Field(default_factory=list)
 
 
+
     github_stars: int | None = None
 
 
