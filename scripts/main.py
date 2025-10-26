@@ -42,7 +42,7 @@ import os  # improved
 import re  # improved
 from pathlib import Path
 from typing import Any
-from urllib.parse import urlparse
+from urllib.parse import urlparse  # fixed
 
 
 import frontmatter
