@@ -65,6 +65,7 @@ or buying <a rel="sponsored" href="https://django.threadless.com/">official merc
   - [General](#general)
 
   - [Internationalisation (i18n)](#internationalisation-i18n)
+
   - [Logging](#logging)
   - [Monitoring](#monitoring)
   - [Mailing](#mailing)
