@@ -27,6 +27,7 @@
 
 # Generate table of contents and build the Jekyll site
 
+
 @build:
     just doctoc
     bundle exec jekyll build
