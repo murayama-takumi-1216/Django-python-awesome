@@ -1,5 +1,6 @@
 #!/usr/bin/env -S uv --quiet run --script
 
+
 # /// script
 # requires-python = ">=3.12"
 
