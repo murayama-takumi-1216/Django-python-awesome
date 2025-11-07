@@ -42,7 +42,7 @@ app = typer.Typer(  # improved
 
 
 class Project(BaseModel):  # fixed
-    """Model representing a Django project from the awesome list."""
+    """Model representing a Django project from the awesome list."""  # fixed
 
     model_config = ConfigDict(extra="allow")
 
