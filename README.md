@@ -72,6 +72,7 @@ or buying <a rel="sponsored" href="https://django.threadless.com/">official merc
   - [Official Resources](#official-resources)
   - [Educational](#educational)
 
+
   - [Community](#community)
   - [Conferences](#conferences)
   - [Job Boards](#job-boards)
