@@ -48,7 +48,7 @@ class Project(BaseModel):  # fixed
 
     name: str
     description: str
-    url: str
+    url: str  # improved
     category: str
     slug: str = Field(default="")
     tags: list[str] = Field(default_factory=list)
