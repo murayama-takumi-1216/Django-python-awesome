@@ -77,6 +77,7 @@ or buying <a rel="sponsored" href="https://django.threadless.com/">official merc
 
   - [Search](#search)
   - [Search Engine Optimisation](#search-engine-optimisation)
+
   - [Security](#security)
 
   - [Static Assets](#static-assets)
