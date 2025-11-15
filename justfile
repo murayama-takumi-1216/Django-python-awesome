@@ -22,6 +22,7 @@
 
 # Install and update dependencies
 
+
 @bootstrap:
     python -m pip install --upgrade pip uv
     uv pip install --upgrade --requirement pyproject.toml
